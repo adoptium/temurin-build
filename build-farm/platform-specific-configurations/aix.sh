@@ -125,7 +125,7 @@ if [ "$JAVA_FEATURE_VERSION" -le 21 ] && [ "$JAVA_FEATURE_VERSION" -ge 11 ]; the
   export PATH=/opt/freeware/bin:$JAVA_HOME/bin:/usr/local/bin:/opt/IBM/xlC/16.1.0/bin:/opt/IBM/xlc/16.1.0/bin:$PATH
   export CC=xlclang
   export CXX=xlclang++
-  if [ "$JAVA_FEATURE_VERSION" -eq 17 ] || [ "$JAVA_FEATURE_VERSION" -eq 21 ]; then
+  if [ "${VARIANT}" == "${BUILD_VARIANT_TEMURIN}" ] && { [ "$JAVA_FEATURE_VERSION" -eq 17 ] || [ "$JAVA_FEATURE_VERSION" -eq 21 ]; }; then
     export CONFIGURE_ARGS_FOR_ANY_PLATFORM="${CONFIGURE_ARGS_FOR_ANY_PLATFORM} --with-extra-cxxflags='-qnotimestamps -include ${SCRIPT_DIR}/aix-nan.h'"
   fi
 fi
