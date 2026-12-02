@@ -16,7 +16,8 @@
 
 #include <math.h>
 
-/* XL 16.1's NAN uses a pointer cast and cannot initialize HarfBuzz's constexpr INVALID. */
+/* XL 16.1's NAN uses a pointer cast and cannot initialize HarfBuzz's constexpr
+ * INVALID. */
 #undef NAN
 #define NAN (__builtin_nanf(""))
 
