@@ -94,7 +94,7 @@ Defined in `ARCH_STAGE_DEFS` in the Jenkinsfile. Each entry maps a stage name to
 | `aarch64-linux` | `ci.role.test&&hw.arch.aarch64&&sw.os.linux` | 8 | ongoing |
 | `x64-alpine-linux` | `ci.role.test&&hw.arch.x86&&sw.os.alpine-linux` | 8 | ongoing |
 | `aarch64-alpine-linux` | `ci.role.test&&hw.arch.aarch64&&sw.os.alpine-linux` | 21 | ongoing |
-| `x64-mac` | `ci.role.test&&hw.arch.x86&&(sw.os.osx\|\|sw.os.mac)` | 8 | ongoing |
+| `x64-mac` | `ci.role.test&&hw.arch.x86&&(sw.os.osx\|\|sw.os.mac)` | 8 | 26 |
 | `aarch64-mac` | `ci.role.test&&hw.arch.aarch64&&(sw.os.osx\|\|sw.os.mac)` | 11 | ongoing |
 | `s390x-linux` | `ci.role.test&&hw.arch.s390x&&sw.os.linux` | 11 | ongoing |
 | `ppc64le-linux` | `ci.role.test&&hw.arch.ppc64le&&sw.os.linux` | 8 | ongoing |

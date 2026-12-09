@@ -56,7 +56,7 @@ temurinPlatforms+=("linux-riscv64");        platformStart+=(17); platformEnd+=(9
 temurinPlatforms+=("linux-s390x");          platformStart+=(11); platformEnd+=(99)
 temurinPlatforms+=("linux-x64");            platformStart+=(8);  platformEnd+=(99)
 temurinPlatforms+=("mac-aarch64");          platformStart+=(11); platformEnd+=(99)
-temurinPlatforms+=("mac-x64");              platformStart+=(8);  platformEnd+=(99)
+temurinPlatforms+=("mac-x64");              platformStart+=(8);  platformEnd+=(26)
 temurinPlatforms+=("windows-aarch64");      platformStart+=(21); platformEnd+=(99)
 temurinPlatforms+=("windows-x64");          platformStart+=(8);  platformEnd+=(99)
 

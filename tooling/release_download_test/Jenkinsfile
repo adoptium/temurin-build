@@ -73,7 +73,7 @@ def ARCH_STAGE_DEFS = [
     'aarch64-linux'        : [ 'ci.role.test&&hw.arch.aarch64&&sw.os.linux',              '-A aarch64 -O linux',        8,  999 ],
     'x64-alpine-linux'     : [ 'ci.role.test&&hw.arch.x86&&sw.os.alpine-linux',           '-A x64 -O alpine-linux',     8,  999 ],
     'aarch64-alpine-linux' : [ 'ci.role.test&&hw.arch.aarch64&&sw.os.alpine-linux',       '-A aarch64 -O alpine-linux', 21, 999 ],
-    'x64-mac'              : [ 'ci.role.test&&hw.arch.x86&&(sw.os.osx||sw.os.mac)',       '-A x64 -O mac',              8,  999 ],
+    'x64-mac'              : [ 'ci.role.test&&hw.arch.x86&&(sw.os.osx||sw.os.mac)',       '-A x64 -O mac',              8,  26  ],
     'aarch64-mac'          : [ 'ci.role.test&&hw.arch.aarch64&&(sw.os.osx||sw.os.mac)',   '-A aarch64 -O mac',          11, 999 ],
     's390x-linux'          : [ 'ci.role.test&&hw.arch.s390x&&sw.os.linux',                '-A s390x -O linux',          11, 999 ],
     'ppc64le-linux'        : [ 'ci.role.test&&hw.arch.ppc64le&&sw.os.linux',              '-A ppc64le -O linux',        8,  999 ],
